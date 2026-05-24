@@ -1,0 +1,248 @@
+﻿@page "/"
+@using System.ComponentModel.DataAnnotations
+@inject Yottabit.Landing.Services.IEmailService EmailService
+
+<PageTitle>Yottabit | Ingeniería del Futuro</PageTitle>
+
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden border-b border-white/5">
+    <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-600/10 blur-[120px] rounded-full -mr-48 -mt-48"></div>
+    
+    <div class="absolute inset-0 z-0 opacity-20">
+        <img src="images/hero-ia.png" class="w-full h-full object-cover" alt="Yottabit AI Future" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#05070A] via-[#05070A]/70 to-transparent"></div>
+    </div>
+
+    <div class="relative z-10 container mx-auto px-6 text-center max-w-5xl">
+        <div class="inline-block w-20 h-1 bg-blue-600 mb-8 rounded-full"></div>
+        
+        <h1 class="text-6xl md:text-[110px] font-black tracking-tighter leading-none mb-4 font-display italic uppercase text-white">
+            YOTTA<span class="text-blue-500">BIT</span>
+        </h1>
+        
+        <p class="text-xs md:text-sm font-semibold tracking-[0.4em] uppercase text-blue-400 mb-12">
+            Ingeniería móvil del futuro
+        </p>
+        
+        <p class="text-lg md:text-xl text-slate-400 mb-12 max-w-3xl mx-auto font-light leading-relaxed">
+            Consultoría de software de alto rendimiento. Diseñamos arquitecturas robustas e inteligentes impulsadas por <span class="text-white font-medium">IA</span>, dominando el ecosistema <span class="text-white font-medium">.NET</span> y adaptándonos a cualquier desafío tecnológico.
+        </p>
+        
+        <div class="flex flex-wrap justify-center gap-3 mb-12">
+            <span class="px-5 py-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-md text-xs font-medium tracking-wide text-slate-300">
+                <i class="fa-solid fa-code text-blue-400 mr-2"></i>.NET Stack
+            </span>
+            <span class="px-5 py-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-md text-xs font-medium tracking-wide text-slate-300">
+                <i class="fa-solid fa-brain text-blue-400 mr-2"></i>IA Integrada
+            </span>
+            <span class="px-5 py-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-md text-xs font-medium tracking-wide text-slate-300">
+                <i class="fa-solid fa-cloud text-blue-400 mr-2"></i>Cloud Native
+            </span>
+        </div>
+
+        <a href="#contacto" class="inline-block bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-500 hover:to-blue-600 text-white px-10 py-5 rounded-2xl font-bold tracking-wide transition-all shadow-[0_0_40px_rgba(37,99,235,0.3)] hover:scale-105 active:scale-95">
+            INICIAR CONSULTORÍA
+        </a>
+    </div>
+</section>
+
+<section class="py-32 container mx-auto px-6 max-w-7xl">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-4">
+        <div>
+            <p class="text-xs font-bold tracking-widest text-blue-500 uppercase mb-3">ADN Corporativo</p>
+            <h2 class="text-4xl md:text-5xl font-display font-bold text-white tracking-tight">NUESTRA IDENTIDAD TÉCNICA</h2>
+        </div>
+        <div class="h-[1px] flex-grow bg-white/10 mx-8 hidden md:block mb-4"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-10 rounded-3xl bg-[#0F111A]/60 border border-white/5 hover:border-blue-500/40 transition-all duration-300 group hover:-translate-y-2 backdrop-blur-sm">
+            <div class="w-14 h-14 rounded-2xl bg-blue-950/40 border border-blue-800/30 flex items-center justify-center mb-8 text-blue-400 group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-arrows-spin text-2xl group-hover:rotate-180 transition-transform duration-1000"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-slate-100 mb-4">Movimiento</h3>
+            <p class="text-slate-400 leading-relaxed text-sm font-light">
+                Metodologías ágiles y despliegue continuo (CI/CD). No somos estáticos; evolucionamos a la velocidad del mercado para mantener tu ventaja competitiva.
+            </p>
+        </div>
+
+        <div class="p-10 rounded-3xl bg-[#0F111A]/60 border border-white/5 hover:border-blue-500/40 transition-all duration-300 group hover:-translate-y-2 backdrop-blur-sm">
+            <div class="w-14 h-14 rounded-2xl bg-blue-950/40 border border-blue-800/30 flex items-center justify-center mb-8 text-blue-400 group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-gears text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-slate-100 mb-4">Ingeniería</h3>
+            <p class="text-slate-400 leading-relaxed text-sm font-light">
+                El código limpio es nuestro estándar. Construimos soluciones de alta disponibilidad con .NET moderno, garantizando robustez y rendimiento empresarial.
+            </p>
+        </div>
+
+        <div class="p-10 rounded-3xl bg-[#0F111A]/60 border border-white/5 hover:border-blue-500/40 transition-all duration-300 group hover:-translate-y-2 backdrop-blur-sm">
+            <div class="w-14 h-14 rounded-2xl bg-blue-950/40 border border-blue-800/30 flex items-center justify-center mb-8 text-blue-400 group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-network-wired text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-slate-100 mb-4">Conexión</h3>
+            <p class="text-slate-400 leading-relaxed text-sm font-light">
+                Integración total y consultoría agnóstica. Unimos infraestructuras cloud, APIs complejas y modelos inteligentes para que todo tu ecosistema funcione en sintonía.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="py-32 bg-[#080910] border-t border-b border-white/5">
+    <div class="container mx-auto px-6 max-w-4xl">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-4 italic">PREGUNTAS FRECUENTES</h2>
+            <div class="h-1 w-16 bg-blue-500 mx-auto rounded-full"></div>
+        </div>
+        
+        <div class="space-y-4">
+            <div class="p-6 rounded-2xl bg-[#0F111A] border border-white/5 border-l-4 border-l-blue-500">
+                <h4 class="text-lg font-bold text-slate-200 mb-2">¿Por qué basar la consultoría en el ecosistema .NET?</h4>
+                <p class="text-slate-400 text-sm leading-relaxed font-light">Porque es uno de los frameworks más rápidos, seguros y maduros del mundo. Permite crear soluciones multiplataforma de nivel empresarial con un rendimiento óptimo y soporte a largo plazo.</p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#0F111A] border border-white/5 border-l-4 border-l-blue-500">
+                <h4 class="text-lg font-bold text-slate-200 mb-2">¿Qué significa que tengan un enfoque "tecnológicamente agnóstico"?</h4>
+                <p class="text-slate-400 text-sm leading-relaxed font-light">Significa que, aunque amamos y dominamos las tecnologías de Microsoft, no nos encasillamos. Evaluamos objetivamente tu problema y elegimos el stack de herramientas que mejor se adapte a las necesidades reales de tu negocio.</p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#0F111A] border border-white/5 border-l-4 border-l-blue-500">
+                <h4 class="text-lg font-bold text-slate-200 mb-2">¿Cómo integran la Inteligencia Artificial en los desarrollos?</h4>
+                <p class="text-slate-400 text-sm leading-relaxed font-light">Vamos más allá de añadir un simple chatbot. Diseñamos automatizaciones de procesos, análisis predictivo de datos y conexiones con modelos de lenguaje avanzados (LLMs) adaptados a las reglas internas de tu empresa.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contacto" class="py-32 container mx-auto px-6 max-w-7xl">
+    <div class="bg-gradient-to-br from-[#0B0D17] to-[#05070A] p-8 md:p-16 rounded-[40px] border border-white/10 shadow-2xl relative overflow-hidden">
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-blue-600/5 blur-[100px] rounded-full pointer-events-none"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-4xl md:text-6xl font-black mb-6 font-display text-white tracking-tight uppercase italic">
+                    Hablemos de tu <br class="hidden md:block" /><span class="text-blue-500">Desafío Técnico</span>
+                </h2>
+                <p class="text-slate-400 text-lg mb-10 font-light leading-relaxed">
+                    ¿Tienes una idea compleja o un sistema que requiera escalar? Cuéntanos tu proyecto. Un ingeniero de software senior analizará tu solicitud para ofrecerte una ruta arquitectónica viable.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4 text-sm text-slate-300 font-light">
+                        <div class="w-6 h-6 rounded-full bg-blue-950 flex items-center justify-center text-blue-400 text-xs"><i class="fa-solid fa-check"></i></div>
+                        <span>Respuesta garantizada en menos de 12 horas.</span>
+                    </div>
+                    <div class="flex items-center gap-4 text-sm text-slate-300 font-light">
+                        <div class="w-6 h-6 rounded-full bg-blue-950 flex items-center justify-center text-blue-400 text-xs"><i class="fa-solid fa-check"></i></div>
+                        <span>Acuerdo de confidencialidad desde el primer contacto.</span>
+                    </div>
+                </div>
+            </div>
+
+            <EditForm Model="contactModel" OnValidSubmit="HandleSubmit" class="space-y-5 bg-white/[0.02] p-8 rounded-3xl border border-white/5 backdrop-blur-md">
+                <DataAnnotationsValidator />
+                
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Nombre Completo</label>
+                    <InputText @bind-Value="contactModel.Name" class="w-full bg-black/40 border border-white/10 rounded-xl p-4 text-white focus:border-blue-500 focus:ring-1 focus:ring-blue-500 outline-none transition-all text-sm" placeholder="Ej. Carlos Alvarado" />
+                    <ValidationMessage For="() => contactModel.Name" class="text-red-400 text-xs mt-1" />
+                </div>
+                
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Correo Electrónico</label>
+                    <InputText @bind-Value="contactModel.Email" class="w-full bg-black/40 border border-white/10 rounded-xl p-4 text-white focus:border-blue-500 focus:ring-1 focus:ring-blue-500 outline-none transition-all text-sm" placeholder="carlos@empresa.com" />
+                    <ValidationMessage For="() => contactModel.Email" class="text-red-400 text-xs mt-1" />
+                </div>
+                
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Mensaje / Requerimiento</label>
+                    <InputTextArea @bind-Value="contactModel.Message" class="w-full bg-black/40 border border-white/10 rounded-xl p-4 text-white h-32 focus:border-blue-500 focus:ring-1 focus:ring-blue-500 outline-none transition-all text-sm resize-none" placeholder="Describe brevemente la solución que necesitas..." />
+                    <ValidationMessage For="() => contactModel.Message" class="text-red-400 text-xs mt-1" />
+                </div>
+
+                <button type="submit" class="w-full py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-xl transition-all shadow-lg shadow-blue-900/30 tracking-wide text-sm uppercase">
+                    Enviar Propuesta
+                </button>
+
+                @if (!string.IsNullOrEmpty(statusMessage))
+                {
+                    <div class="mt-4 p-4 rounded-xl bg-blue-950/40 border border-blue-500/30 text-blue-400 text-xs text-center animate-pulse">
+                        <i class="fa-solid fa-circle-info mr-2"></i>@statusMessage
+                    </div>
+                }
+            </EditForm>
+        </div>
+    </div>
+</section>
+
+<footer class="py-16 border-t border-white/5 bg-[#030408]">
+    <div class="container mx-auto px-6 text-center">
+        <h2 class="text-2xl font-display font-bold tracking-widest text-white/40 mb-12 italic">yottabit.com</h2>
+        
+        <div class="grid grid-cols-2 md:grid-cols-6 gap-8 max-w-5xl mx-auto opacity-50 hover:opacity-90 transition-opacity duration-500">
+            <div class="flex flex-col items-center gap-2">
+                <i class="fa-solid fa-arrows-left-right text-blue-500 text-lg"></i>
+                <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-slate-300">Movimiento</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <i class="fa-solid fa-compass-drafting text-blue-500 text-lg"></i>
+                <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-slate-300">Ingeniería</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <i class="fa-solid fa-link text-blue-500 text-lg"></i>
+                <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-slate-300">Conexión</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <i class="fa-solid fa-bullseye text-blue-500 text-lg"></i>
+                <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-slate-300">Precisión</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <i class="fa-solid fa-chart-line text-blue-500 text-lg"></i>
+                <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-slate-300">Evolución</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <i class="fa-solid fa-bolt text-blue-500 text-lg"></i>
+                <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-slate-300">Futuro</span>
+            </div>
+        </div>
+        
+        <p class="text-xs text-slate-600 mt-16 font-light">&copy; @DateTime.Now.Year Yottabit. Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+@code {
+    private ContactForm contactModel = new();
+    private string statusMessage = "";
+
+    public class ContactForm
+    {
+        [Required(ErrorMessage = "El nombre es obligatorio.")]
+        [StringLength(50, ErrorMessage = "Nombre demasiado largo.")]
+        public string Name { get; set; } = "";
+
+        [Required(ErrorMessage = "El correo es obligatorio.")]
+        [EmailAddress(ErrorMessage = "Por favor ingresa un correo válido.")]
+        public string Email { get; set; } = "";
+
+        [Required(ErrorMessage = "Por favor escribe tu mensaje o desafío técnico.")]
+        [StringLength(1000, ErrorMessage = "El mensaje no puede exceder los 1000 caracteres.")]
+        public string Message { get; set; } = "";
+    }
+
+    private async Task HandleSubmit()
+    {
+        statusMessage = "Procesando y enviando solicitud de forma segura...";
+                
+        bool exito = await EmailService.SendContactEmailAsync(contactModel.Name, contactModel.Email, contactModel.Message);
+        
+        await Task.Delay(1000);
+
+        if (exito)
+        {
+            statusMessage = "¡Propuesta enviada con éxito! Nuestro equipo técnico se comunicará contigo pronto.";
+            contactModel = new();
+        }
+        else
+        {
+            statusMessage = "Error en el servidor de correo. Por favor, intenta de nuevo o escríbenos directamente.";
+        }
+    }
+}
